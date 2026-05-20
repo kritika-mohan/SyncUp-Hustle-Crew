@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SyncUp | Instagram Hiring Post Generator</title>
+  <!-- Google Fonts: Syne (Gen Z Bold Heading) & Plus Jakarta Sans (Clean Modern Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- html2canvas CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header for Dashboard -->
+    <header class="app-header">
+      <div class="logo-area">
+        <span class="brand-badge">SyncUp</span>
+        <h1>Instagram Post Studio</h1>
+      </div>
+      <p class="subtitle">Design bold, scroll-stopping startup hiring posts in seconds</p>
+    </header>
+
+    <main class="app-body">
+      <!-- SIDEBAR CONTROLS -->
+      <section class="control-panel">
+        <div class="section-title">
+          <i data-lucide="sliders" class="section-icon"></i>
+          <h2>Customizer</h2>
+        </div>
+
+        <!-- 1. TEXT CONTENT -->
+        <div class="card-group">
+          <h3>Content Details</h3>
+          <div class="input-field">
+            <label for="input-heading">Main Heading</label>
+            <input type="text" id="input-heading" value="WE ARE HIRING 🚀">
+          </div>
+          <div class="input-field">
+            <label for="input-subheading">Job Role / Subheading</label>
+            <input type="text" id="input-subheading" value="Business Development Intern">
+          </div>
+          <div class="input-field">
+            <label for="input-cta">CTA Button Text</label>
+            <input type="text" id="input-cta" value="Apply Now">
+          </div>
+          <div class="input-field">
+            <label for="input-brand">Brand Name</label>
+            <input type="text" id="input-brand" value="SyncUp">
+          </div>
+          <div class="input-field">
+            <label for="input-sticker">Badge Sticker Text</label>
+            <input type="text" id="input-sticker" value="JOIN THE TEAM ⚡">
+          </div>
+        </div>
+
+        <!-- 2. PERKS EDITOR -->
+        <div class="card-group">
+          <h3>Perks & Benefits</h3>
+          <div class="perks-list-editor">
+            <!-- Perk 1 -->
+            <div class="perk-row" data-index="0">
+              <div class="icon-selector-wrapper">
+                <button type="button" class="icon-btn-select" title="Change Icon">
+                  <i data-lucide="globe"></i>
+                </button>
+                <div class="icon-dropdown hidden">
+                  <div class="icon-grid">
+                    <span data-icon="globe" class="icon-option active"><i data-lucide="globe"></i></span>
+                    <span data-icon="zap" class="icon-option"><i data-lucide="zap"></i></span>
+                    <span data-icon="flame" class="icon-option"><i data-lucide="flame"></i></span>
+                    <span data-icon="trending-up" class="icon-option"><i data-lucide="trending-up"></i></span>
+                    <span data-icon="briefcase" class="icon-option"><i data-lucide="briefcase"></i></span>
+                    <span data-icon="map-pin" class="icon-option"><i data-lucide="map-pin"></i></span>
+                    <span data-icon="award" class="icon-option"><i data-lucide="award"></i></span>
+                    <span data-icon="users" class="icon-option"><i data-lucide="users"></i></span>
+                    <span data-icon="rocket" class="icon-option"><i data-lucide="rocket"></i></span>
+                    <span data-icon="dollar-sign" class="icon-option"><i data-lucide="dollar-sign"></i></span>
+                    <span data-icon="clock" class="icon-option"><i data-lucide="clock"></i></span>
+                    <span data-icon="sparkles" class="icon-option"><i data-lucide="sparkles"></i></span>
+                  </div>
+                </div>
+              </div>
+              <input type="text" class="perk-text-input" value="Remote Opportunity">
+            </div>
+
+            <!-- Perk 2 -->
+            <div class="perk-row" data-index="1">
+              <div class="icon-selector-wrapper">
+                <button type="button" class="icon-btn-select" title="Change Icon">
+                  <i data-lucide="zap"></i>
+                </button>
+                <div class="icon-dropdown hidden">
+                  <div class="icon-grid">
+                    <span data-icon="globe" class="icon-option"><i data-lucide="globe"></i></span>
+                    <span data-icon="zap" class="icon-option active"><i data-lucide="zap"></i></span>
+                    <span data-icon="flame" class="icon-option"><i data-lucide="flame"></i></span>
+                    <span data-icon="trending-up" class="icon-option"><i data-lucide="trending-up"></i></span>
+                    <span data-icon="briefcase" class="icon-option"><i data-lucide="briefcase"></i></span>
+                    <span data-icon="map-pin" class="icon-option"><i data-lucide="map-pin"></i></span>
+                    <span data-icon="award" class="icon-option"><i data-lucide="award"></i></span>
+                    <span data-icon="users" class="icon-option"><i data-lucide="users"></i></span>
+                    <span data-icon="rocket" class="icon-option"><i data-lucide="rocket"></i></span>
+                    <span data-icon="dollar-sign" class="icon-option"><i data-lucide="dollar-sign"></i></span>
+                    <span data-icon="clock" class="icon-option"><i data-lucide="clock"></i></span>
+                    <span data-icon="sparkles" class="icon-option"><i data-lucide="sparkles"></i></span>
+                  </div>
+                </div>
+              </div>
+              <input type="text" class="perk-text-input" value="Performance Incentives">
+            </div>
+
+            <!-- Perk 3 -->
+            <div class="perk-row" data-index="2">
+              <div class="icon-selector-wrapper">
+                <button type="button" class="icon-btn-select" title="Change Icon">
+                  <i data-lucide="flame"></i>
+                </button>
+                <div class="icon-dropdown hidden">
+                  <div class="icon-grid">
+                    <span data-icon="globe" class="icon-option"><i data-lucide="globe"></i></span>
+                    <span data-icon="zap" class="icon-option"><i data-lucide="zap"></i></span>
+                    <span data-icon="flame" class="icon-option active"><i data-lucide="flame"></i></span>
+                    <span data-icon="trending-up" class="icon-option"><i data-lucide="trending-up"></i></span>
+                    <span data-icon="briefcase" class="icon-option"><i data-lucide="briefcase"></i></span>
+                    <span data-icon="map-pin" class="icon-option"><i data-lucide="map-pin"></i></span>
+                    <span data-icon="award" class="icon-option"><i data-lucide="award"></i></span>
+                    <span data-icon="users" class="icon-option"><i data-lucide="users"></i></span>
+                    <span data-icon="rocket" class="icon-option"><i data-lucide="rocket"></i></span>
+                    <span data-icon="dollar-sign" class="icon-option"><i data-lucide="dollar-sign"></i></span>
+                    <span data-icon="clock" class="icon-option"><i data-lucide="clock"></i></span>
+                    <span data-icon="sparkles" class="icon-option"><i data-lucide="sparkles"></i></span>
+                  </div>
+                </div>
+              </div>
+              <input type="text" class="perk-text-input" value="Startup Exposure">
+            </div>
+
+            <!-- Perk 4 -->
+            <div class="perk-row" data-index="3">
+              <div class="icon-selector-wrapper">
+                <button type="button" class="icon-btn-select" title="Change Icon">
+                  <i data-lucide="trending-up"></i>
+                </button>
+                <div class="icon-dropdown hidden">
+                  <div class="icon-grid">
+                    <span data-icon="globe" class="icon-option"><i data-lucide="globe"></i></span>
+                    <span data-icon="zap" class="icon-option"><i data-lucide="zap"></i></span>
+                    <span data-icon="flame" class="icon-option"><i data-lucide="flame"></i></span>
+                    <span data-icon="trending-up" class="icon-option active"><i data-lucide="trending-up"></i></span>
+                    <span data-icon="briefcase" class="icon-option"><i data-lucide="briefcase"></i></span>
+                    <span data-icon="map-pin" class="icon-option"><i data-lucide="map-pin"></i></span>
+                    <span data-icon="award" class="icon-option"><i data-lucide="award"></i></span>
+                    <span data-icon="users" class="icon-option"><i data-lucide="users"></i></span>
+                    <span data-icon="rocket" class="icon-option"><i data-lucide="rocket"></i></span>
+                    <span data-icon="dollar-sign" class="icon-option"><i data-lucide="dollar-sign"></i></span>
+                    <span data-icon="clock" class="icon-option"><i data-lucide="clock"></i></span>
+                    <span data-icon="sparkles" class="icon-option"><i data-lucide="sparkles"></i></span>
+                  </div>
+                </div>
+              </div>
+              <input type="text" class="perk-text-input" value="Fast Growth Environment">
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. VISUAL STYLE SELECTORS -->
+        <div class="card-group">
+          <h3>Aesthetic & Theme</h3>
+          
+          <div class="input-field">
+            <label>Background Theme</label>
+            <div class="theme-presets">
+              <button class="theme-preset-btn active" data-theme="cyber-neon" style="background: linear-gradient(135deg, #090214 0%, #150933 50%, #030d22 100%);">
+                Cyber Neon
+              </button>
+              <button class="theme-preset-btn" data-theme="midnight-cosmic" style="background: linear-gradient(135deg, #0d0c1d 0%, #2a1147 60%, #48145c 100%);">
+                Cosmic
+              </button>
+              <button class="theme-preset-btn" data-theme="sunset-cyberpunk" style="background: linear-gradient(135deg, #14051a 0%, #3e0b2e 50%, #ff4b1f 100%);">
+                Sunset
+              </button>
+              <button class="theme-preset-btn" data-theme="monochrome-tech" style="background: linear-gradient(135deg, #080a0c 0%, #111820 60%, #1c2630 100%);">
+                Monochrome
+              </button>
+            </div>
+          </div>
+
+          <div class="input-field">
+            <label for="range-glow">Ambient Glow Intensity</label>
+            <div class="range-wrapper">
+              <input type="range" id="range-glow" min="0.2" max="1.5" step="0.1" value="0.8">
+              <span id="val-glow">80%</span>
+            </div>
+          </div>
+
+          <div class="input-field">
+            <label for="range-blur">Glass Blur Level</label>
+            <div class="range-wrapper">
+              <input type="range" id="range-blur" min="4" max="24" step="2" value="12">
+              <span id="val-blur">12px</span>
+            </div>
+          </div>
+
+          <div class="toggle-field">
+            <label for="toggle-noise">Film Grain Noise Overlay</label>
+            <input type="checkbox" id="toggle-noise" checked>
+          </div>
+
+          <div class="toggle-field">
+            <label for="toggle-particles">Floating Cosmic Orbs</label>
+            <input type="checkbox" id="toggle-particles" checked>
+          </div>
+        </div>
+
+        <!-- EXPORT BUTTONS -->
+        <div class="export-actions">
+          <button id="btn-export" class="btn-primary">
+            <i data-lucide="download"></i>
+            Download PNG
+          </button>
+          <button id="btn-figma" class="btn-secondary">
+            <i data-lucide="figma"></i>
+            Export to Figma (SVG)
+          </button>
+        </div>
+      </section>
+
+      <!-- PREVIEW PANEL -->
+      <section class="preview-panel">
+        <div class="preview-header">
+          <span class="preview-title">Instagram Post Preview (1:1 Ratio)</span>
+          <div class="preview-controls">
+            <span class="preview-size-badge">1080 × 1080 px</span>
+          </div>
+        </div>
+
+        <!-- The Wrapper that handles responsive scaling of the 1080px canvas -->
+        <div class="canvas-wrapper">
+          <!-- The Actual 1080x1080 Container to render and capture -->
+          <div id="post-canvas" class="post-canvas theme-cyber-neon">
+            <!-- Subtle Noise Overlay SVG -->
+            <div class="noise-overlay" id="canvas-noise"></div>
+
+            <!-- Glowing Orbs (Dynamic styling applied by JS) -->
+            <div class="ambient-glowing-orbs" id="canvas-orbs">
+              <div class="orb orb-1"></div>
+              <div class="orb orb-2"></div>
+              <div class="orb orb-3"></div>
+            </div>
+
+            <!-- Canvas Grid Pattern -->
+            <div class="grid-overlay"></div>
+
+            <!-- Blueprint Tech Crosshairs -->
+            <div class="blueprint-crosshair ch-tl">+</div>
+            <div class="blueprint-crosshair ch-tr">+</div>
+            <div class="blueprint-crosshair ch-bl">+</div>
+            <div class="blueprint-crosshair ch-br">+</div>
+
+            <!-- Content Area inside Post -->
+            <div class="canvas-content">
+              <!-- Floating Sticker Badge -->
+              <div class="canvas-sticker" id="canvas-sticker-el">
+                <span id="canvas-sticker-text">JOIN THE TEAM ⚡</span>
+              </div>
+
+              <!-- Top Header: Modern Tech Grid Tag & Sparkle -->
+              <div class="canvas-top-tag">
+                <span class="pulse-dot"></span>
+                <span>SYNCUP CAREERS</span>
+              </div>
+
+              <!-- Main Heading: Big, Gen Z, futuristic bold -->
+              <div class="canvas-heading-container">
+                <h2 id="canvas-heading" class="neon-heading-glow">WE ARE HIRING 🚀</h2>
+              </div>
+
+              <!-- Subheading: Clean, styled role pill/card -->
+              <div class="canvas-role-badge">
+                <span id="canvas-subheading">Business Development Intern</span>
+              </div>
+
+              <!-- Main Glassmorphic Perks Card -->
+              <div class="canvas-perks-card" id="canvas-card">
+                <!-- Glowing corner borders -->
+                <div class="corner-glow top-left"></div>
+                <div class="corner-glow top-right"></div>
+                <div class="corner-glow bottom-left"></div>
+                <div class="corner-glow bottom-right"></div>
+                
+                <div class="card-inner">
+                  <div class="perk-item">
+                    <div class="perk-icon-bg">
+                      <i data-lucide="globe" id="preview-icon-0"></i>
+                    </div>
+                    <span id="preview-text-0" class="perk-text">Remote Opportunity</span>
+                  </div>
+
+                  <div class="perk-item">
+                    <div class="perk-icon-bg">
+                      <i data-lucide="zap" id="preview-icon-1"></i>
+                    </div>
+                    <span id="preview-text-1" class="perk-text">Performance Incentives</span>
+                  </div>
+
+                  <div class="perk-item">
+                    <div class="perk-icon-bg">
+                      <i data-lucide="flame" id="preview-icon-2"></i>
+                    </div>
+                    <span id="preview-text-2" class="perk-text">Startup Exposure</span>
+                  </div>
+
+                  <div class="perk-item">
+                    <div class="perk-icon-bg">
+                      <i data-lucide="trending-up" id="preview-icon-3"></i>
+                    </div>
+                    <span id="preview-text-3" class="perk-text">Fast Growth Environment</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- CTA Button Section -->
+              <div class="canvas-cta-section">
+                <div class="cta-pill" id="canvas-cta">
+                  <span id="canvas-cta-text">Apply Now</span>
+                  <i data-lucide="arrow-up-right"></i>
+                </div>
+              </div>
+
+              <!-- Footer Brand Area -->
+              <div class="canvas-footer">
+                <div class="logo-flex">
+                  <div class="logo-icon-grid">
+                    <div class="dot d1"></div>
+                    <div class="dot d2"></div>
+                    <div class="dot d3"></div>
+                  </div>
+                  <span class="logo-text" id="canvas-brand">SyncUp</span>
+                </div>
+                <div class="viral-tag">#JoinTheMovement</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="canvas-hint">
+          <i data-lucide="info"></i>
+          <span>The post will export at ultra-crisp 1080×1080 resolution, optimized for Instagram, LinkedIn, and Twitter.</span>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
